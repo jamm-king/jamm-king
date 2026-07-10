@@ -4,8 +4,8 @@ I'm an indie developer building web products from idea to production.
 
 Currently working on:
 
+- [Time Archive](https://time-archive.com) — A marketplace where people can own and trade moments in time.
 - [Loopbox](https://loopbox.art) — An AI-powered workspace for creating music, images, loop videos, and rendered media.
-- [Time Archive](developing) — A marketplace where people can own and trade moments in time.
 
 ## What I work with
 
